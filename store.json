@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25T13:13:30.107Z",
+  "updated": "2026-12-04T04:35:48.687Z",
   "categories": [
     {
       "id": "igri",
@@ -45,15 +45,15 @@
       },
       "release": null,
       "downloads": null,
-      "updated": "2026-11-18T19:12:57Z",
+      "updated": "2026-12-03T04:01:31Z",
       "shots": [
         {
           "kind": "phone",
-          "src": "shots/quran-kerim-phone.jpg?v=20261119115619"
+          "src": "shots/quran-kerim-phone.jpg?v=20261204043707"
         },
         {
           "kind": "pc",
-          "src": "shots/quran-kerim-pc.jpg?v=20261119115619"
+          "src": "shots/quran-kerim-pc.jpg?v=20261204043707"
         }
       ]
     },
@@ -496,7 +496,7 @@
         "apk": 4,
         "win": 9
       },
-      "updated": "2026-11-24T17:18:44Z",
+      "updated": "2026-12-04T00:40:00Z",
       "shots": []
     },
     {
