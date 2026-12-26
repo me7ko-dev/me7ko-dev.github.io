@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:50:45.254Z",
+  "updated": "2026-12-26T10:22:29.478Z",
   "categories": [
     {
       "id": "igri",
@@ -112,14 +112,14 @@
             "name": "RodopskaFerma-windows.zip",
             "url": "https://github.com/me7ko-dev/rodopska-ferma/releases/download/latest/RodopskaFerma-windows.zip",
             "size": 173232671,
-            "downloads": 2
+            "downloads": 4
           }
         ]
       },
       "downloads": {
-        "total": 2,
+        "total": 4,
         "apk": 0,
-        "win": 2
+        "win": 4
       },
       "updated": "2026-10-12T13:46:53Z",
       "shots": [
@@ -465,38 +465,38 @@
       "featured": false,
       "play": null,
       "release": {
-        "tag": "native-build-392",
-        "date": "2026-12-22T23:19:27Z",
+        "tag": "native-build-417",
+        "date": "2026-12-25T23:45:22Z",
         "files": [
           {
             "kind": "apk",
             "name": "genesis-remote-android.apk",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-392/genesis-remote-android.apk",
-            "size": 126854235,
-            "downloads": 2
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-417/genesis-remote-android.apk",
+            "size": 124377674,
+            "downloads": 1
           },
           {
             "kind": "win",
             "name": "Genesis-Setup-0.1.0.exe",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-392/Genesis-Setup-0.1.0.exe",
-            "size": 111597628,
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-417/Genesis-Setup-0.1.0.exe",
+            "size": 111597627,
             "downloads": 1
           },
           {
             "kind": "win",
             "name": "genesis-windows-x64.zip",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-392/genesis-windows-x64.zip",
-            "size": 41109123,
-            "downloads": 2
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-417/genesis-windows-x64.zip",
+            "size": 41130796,
+            "downloads": 1
           }
         ]
       },
       "downloads": {
-        "total": 18,
+        "total": 17,
         "apk": 6,
-        "win": 12
+        "win": 11
       },
-      "updated": "2026-12-25T09:01:56Z",
+      "updated": "2026-12-26T09:01:23Z",
       "shots": []
     },
     {
