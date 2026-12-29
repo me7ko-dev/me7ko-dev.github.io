@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:57:02.089Z",
+  "updated": "2026-12-29T11:22:03.486Z",
   "categories": [
     {
       "id": "igri",
@@ -45,15 +45,15 @@
       },
       "release": null,
       "downloads": null,
-      "updated": "2026-12-03T04:01:31Z",
+      "updated": "2026-12-28T20:59:25Z",
       "shots": [
         {
           "kind": "phone",
-          "src": "shots/quran-kerim-phone.jpg?v=20261204043707"
+          "src": "shots/quran-kerim-phone.jpg?v=20261229112258"
         },
         {
           "kind": "pc",
-          "src": "shots/quran-kerim-pc.jpg?v=20261204043707"
+          "src": "shots/quran-kerim-pc.jpg?v=20261229112258"
         }
       ]
     },
@@ -121,7 +121,7 @@
         "apk": 0,
         "win": 4
       },
-      "updated": "2026-10-12T13:46:53Z",
+      "updated": "2026-12-29T05:05:36Z",
       "shots": [
         {
           "kind": "phone",
@@ -473,30 +473,30 @@
             "name": "genesis-remote-android.apk",
             "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-429/genesis-remote-android.apk",
             "size": 124377674,
-            "downloads": 1
+            "downloads": 2
           },
           {
             "kind": "win",
             "name": "Genesis-Setup-0.1.0.exe",
             "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-429/Genesis-Setup-0.1.0.exe",
             "size": 111597626,
-            "downloads": 1
+            "downloads": 2
           },
           {
             "kind": "win",
             "name": "genesis-windows-x64.zip",
             "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-429/genesis-windows-x64.zip",
             "size": 41149272,
-            "downloads": 1
+            "downloads": 2
           }
         ]
       },
       "downloads": {
-        "total": 15,
-        "apk": 5,
-        "win": 10
+        "total": 30,
+        "apk": 10,
+        "win": 20
       },
-      "updated": "2026-12-28T09:09:33Z",
+      "updated": "2026-12-29T09:04:22Z",
       "shots": []
     },
     {
