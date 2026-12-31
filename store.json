@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:58:07.123Z",
+  "updated": "2026-12-31T11:18:21.790Z",
   "categories": [
     {
       "id": "igri",
@@ -75,15 +75,15 @@
       "play": null,
       "release": null,
       "downloads": null,
-      "updated": "2026-11-17T15:33:22Z",
+      "updated": "2026-12-31T08:58:33Z",
       "shots": [
         {
           "kind": "phone",
-          "src": "shots/muallim-phone.jpg?v=20261121112757"
+          "src": "shots/muallim-phone.jpg?v=20261231111845"
         },
         {
           "kind": "pc",
-          "src": "shots/muallim-pc.jpg?v=20261121112757"
+          "src": "shots/muallim-pc.jpg?v=20261231111845"
         }
       ]
     },
@@ -121,7 +121,7 @@
         "apk": 0,
         "win": 4
       },
-      "updated": "2026-12-29T16:58:59Z",
+      "updated": "2026-12-31T04:59:41Z",
       "shots": [
         {
           "kind": "phone",
@@ -465,38 +465,38 @@
       "featured": false,
       "play": null,
       "release": {
-        "tag": "native-build-436",
-        "date": "2026-12-29T22:05:42Z",
+        "tag": "native-build-440",
+        "date": "2026-12-30T13:31:00Z",
         "files": [
           {
             "kind": "apk",
             "name": "genesis-remote-android.apk",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-436/genesis-remote-android.apk",
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-440/genesis-remote-android.apk",
             "size": 124377674,
             "downloads": 1
           },
           {
             "kind": "win",
             "name": "Genesis-Setup-0.1.0.exe",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-436/Genesis-Setup-0.1.0.exe",
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-440/Genesis-Setup-0.1.0.exe",
             "size": 111597627,
             "downloads": 1
           },
           {
             "kind": "win",
             "name": "genesis-windows-x64.zip",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-436/genesis-windows-x64.zip",
-            "size": 41157395,
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-440/genesis-windows-x64.zip",
+            "size": 41165012,
             "downloads": 1
           }
         ]
       },
       "downloads": {
-        "total": 27,
-        "apk": 9,
-        "win": 18
+        "total": 21,
+        "apk": 7,
+        "win": 14
       },
-      "updated": "2026-12-29T23:13:45Z",
+      "updated": "2026-12-30T21:08:28Z",
       "shots": []
     },
     {
