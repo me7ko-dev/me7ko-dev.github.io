@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:18:21.790Z",
+  "updated": "2027-01-01T11:29:47.092Z",
   "categories": [
     {
       "id": "igri",
@@ -49,11 +49,11 @@
       "shots": [
         {
           "kind": "phone",
-          "src": "shots/quran-kerim-phone.jpg?v=20261229112258"
+          "src": "shots/quran-kerim-phone.jpg?v=20270101113028"
         },
         {
           "kind": "pc",
-          "src": "shots/quran-kerim-pc.jpg?v=20261229112258"
+          "src": "shots/quran-kerim-pc.jpg?v=20270101113028"
         }
       ]
     },
@@ -465,38 +465,38 @@
       "featured": false,
       "play": null,
       "release": {
-        "tag": "native-build-440",
-        "date": "2026-12-30T13:31:00Z",
+        "tag": "native-build-465",
+        "date": "2027-01-01T05:38:07Z",
         "files": [
           {
             "kind": "apk",
             "name": "genesis-remote-android.apk",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-440/genesis-remote-android.apk",
-            "size": 124377674,
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-465/genesis-remote-android.apk",
+            "size": 124377670,
             "downloads": 1
           },
           {
             "kind": "win",
             "name": "Genesis-Setup-0.1.0.exe",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-440/Genesis-Setup-0.1.0.exe",
-            "size": 111597627,
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-465/Genesis-Setup-0.1.0.exe",
+            "size": 111597630,
             "downloads": 1
           },
           {
             "kind": "win",
             "name": "genesis-windows-x64.zip",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-440/genesis-windows-x64.zip",
-            "size": 41165012,
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-465/genesis-windows-x64.zip",
+            "size": 41208421,
             "downloads": 1
           }
         ]
       },
       "downloads": {
-        "total": 21,
-        "apk": 7,
-        "win": 14
+        "total": 15,
+        "apk": 5,
+        "win": 10
       },
-      "updated": "2026-12-30T21:08:28Z",
+      "updated": "2027-01-01T11:26:24Z",
       "shots": []
     },
     {
