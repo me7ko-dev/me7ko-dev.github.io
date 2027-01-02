@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:29:47.092Z",
+  "updated": "2027-01-02T10:37:57.936Z",
   "categories": [
     {
       "id": "igri",
@@ -465,38 +465,38 @@
       "featured": false,
       "play": null,
       "release": {
-        "tag": "native-build-465",
-        "date": "2027-01-01T05:38:07Z",
+        "tag": "native-build-507",
+        "date": "2027-01-02T10:33:36Z",
         "files": [
           {
             "kind": "apk",
             "name": "genesis-remote-android.apk",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-465/genesis-remote-android.apk",
-            "size": 124377670,
-            "downloads": 1
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-507/genesis-remote-android.apk",
+            "size": 124377674,
+            "downloads": 0
           },
           {
             "kind": "win",
             "name": "Genesis-Setup-0.1.0.exe",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-465/Genesis-Setup-0.1.0.exe",
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-507/Genesis-Setup-0.1.0.exe",
             "size": 111597630,
-            "downloads": 1
+            "downloads": 0
           },
           {
             "kind": "win",
             "name": "genesis-windows-x64.zip",
-            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-465/genesis-windows-x64.zip",
-            "size": 41208421,
-            "downloads": 1
+            "url": "https://github.com/me7ko-dev/genesis-agent/releases/download/native-build-507/genesis-windows-x64.zip",
+            "size": 41720375,
+            "downloads": 0
           }
         ]
       },
       "downloads": {
-        "total": 15,
-        "apk": 5,
-        "win": 10
+        "total": 12,
+        "apk": 4,
+        "win": 8
       },
-      "updated": "2027-01-01T11:26:24Z",
+      "updated": "2027-01-02T10:33:38Z",
       "shots": []
     },
     {
